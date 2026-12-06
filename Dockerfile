@@ -30,6 +30,6 @@ COPY --from=builder /build/target/orderpulse.war /usr/local/tomcat/webapps/ROOT.
 EXPOSE 8080
 
 HEALTHCHECK --interval=30s --timeout=5s --start-period=30s --retries=3 \
-    CMD curl -fsS http://localhost:8080/health || exit 1
+    CMD sh -c 'curl -fsS "http://localhost:${PORT:-8080}/health" || exit 1'
 
-CMD ["catalina.sh", "run"]
+CMD ["sh", "-c", "if [ -n \"$PORT\" ] && [ \"$PORT\" != \"8080\" ]; then sed -i \"s/port=\\\"8080\\\"/port=\\\"$PORT\\\"/\" /usr/local/tomcat/conf/server.xml; fi && exec catalina.sh run"]
