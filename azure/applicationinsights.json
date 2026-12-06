@@ -1,0 +1,13 @@
+{
+  "role": {
+    "name": "OrderPulse"
+  },
+  "instrumentation": {
+    "logging": {
+      "level": "INFO"
+    },
+    "jdbc": {
+      "enabled": true
+    }
+  }
+}
