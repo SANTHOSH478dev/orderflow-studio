@@ -8,7 +8,7 @@
         <div class="card-body">
             <div class="text-center mb-4">
                 <div class="display-6 text-primary mb-1"><i class="bi bi-activity"></i></div>
-                <h1 class="h4 fw-bold text-primary mb-1">OrderPulse</h1>
+                <h1 class="h4 fw-bold text-primary mb-1">OrderFlow Studio</h1>
                 <p class="text-muted small mb-0">Order Management &amp; Azure Cloud Monitoring Demo</p>
             </div>
 
@@ -51,7 +51,7 @@
             </form>
 
             <div class="text-center mt-3 small">
-                New to OrderPulse?
+                New to OrderFlow Studio?
                 <a href="${pageContext.request.contextPath}/register" class="text-decoration-none fw-semibold">
                     Create an account
                 </a>

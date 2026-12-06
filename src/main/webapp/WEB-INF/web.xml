@@ -5,7 +5,7 @@
          https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
          version="6.0">
 
-    <display-name>OrderPulse</display-name>
+    <display-name>OrderFlow Studio</display-name>
 
     <!-- Session configuration: 30-minute timeout, HttpOnly cookie, no URL rewriting -->
     <session-config>

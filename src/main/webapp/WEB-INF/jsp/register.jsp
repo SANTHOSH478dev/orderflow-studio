@@ -7,7 +7,7 @@
     <div class="card op-auth-card bg-white p-4">
         <div class="card-body">
             <div class="text-center mb-4">
-                <h1 class="h4 fw-bold text-primary mb-1">Create OrderPulse Account</h1>
+                <h1 class="h4 fw-bold text-primary mb-1">Create OrderFlow Studio Account</h1>
                 <p class="text-muted small mb-0">Standard USER role with order management access</p>
             </div>
 

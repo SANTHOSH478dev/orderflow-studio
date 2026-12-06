@@ -2,7 +2,7 @@
 <div class="op-shell">
     <aside class="op-sidebar">
         <div class="op-brand">
-            <i class="bi bi-activity me-2"></i>OrderPulse
+            <i class="bi bi-activity me-2"></i>OrderFlow Studio
             <small>Order &amp; Cloud Monitoring</small>
         </div>
         <nav class="nav flex-column op-nav py-3 flex-grow-1">
@@ -32,7 +32,7 @@
         <header class="op-topbar d-flex flex-wrap justify-content-between align-items-center gap-2">
             <div>
                 <h1 class="h5 mb-0 fw-semibold">
-                    <c:out value="${pageTitle != null ? pageTitle : 'OrderPulse'}" />
+                    <c:out value="${pageTitle != null ? pageTitle : 'OrderFlow Studio'}" />
                 </h1>
             </div>
             <div class="d-flex align-items-center gap-3">
