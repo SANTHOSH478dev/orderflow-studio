@@ -1,0 +1,167 @@
+:root {
+    --op-primary: #1d4ed8;
+    --op-primary-dark: #1e3a8a;
+    --op-primary-soft: #eff6ff;
+    --op-bg: #f4f7fb;
+    --op-surface: #ffffff;
+    --op-border: #e2e8f0;
+    --op-text: #1e293b;
+    --op-muted: #64748b;
+}
+
+body {
+    background-color: var(--op-bg);
+    color: var(--op-text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.op-shell {
+    min-height: 100vh;
+    display: flex;
+}
+
+.op-sidebar {
+    width: 250px;
+    background: linear-gradient(180deg, var(--op-primary-dark) 0%, #172554 100%);
+    color: #fff;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.op-brand {
+    padding: 1.25rem 1.5rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 0.3px;
+}
+
+.op-brand small {
+    display: block;
+    font-weight: 400;
+    font-size: 0.72rem;
+    color: #bfdbfe;
+    margin-top: 2px;
+}
+
+.op-nav .nav-link {
+    color: #dbeafe;
+    padding: 0.7rem 1.25rem;
+    border-radius: 0.5rem;
+    margin: 0.2rem 0.75rem;
+    font-weight: 500;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.op-nav .nav-link:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.op-nav .nav-link.active {
+    background-color: var(--op-primary);
+    color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.op-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.op-topbar {
+    background-color: var(--op-surface);
+    border-bottom: 1px solid var(--op-border);
+    padding: 0.85rem 1.5rem;
+}
+
+.op-card {
+    background-color: var(--op-surface);
+    border: 1px solid var(--op-border);
+    border-radius: 0.75rem;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.op-stat-card {
+    border-left: 4px solid var(--op-primary);
+}
+
+.op-stat-card.pending { border-left-color: #f59e0b; }
+.op-stat-card.completed { border-left-color: #10b981; }
+.op-stat-card.cancelled { border-left-color: #ef4444; }
+
+.op-stat-value {
+    font-size: 1.85rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+/* Status Badges */
+.badge-status {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.4em 0.7em;
+    border-radius: 999px;
+}
+
+.status-CREATED { background-color: #dbeafe; color: #1e40af; }
+.status-PROCESSING { background-color: #fef3c7; color: #92400e; }
+.status-SHIPPED { background-color: #e0e7ff; color: #3730a3; }
+.status-DELIVERED { background-color: #d1fae5; color: #065f46; }
+.status-CANCELLED { background-color: #fee2e2; color: #991b1b; }
+
+/* Auth pages */
+.op-auth-wrapper {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.op-auth-card {
+    max-width: 440px;
+    width: 100%;
+    border-radius: 1rem;
+    border: 1px solid #bfdbfe;
+    box-shadow: 0 12px 30px rgba(30, 58, 138, 0.1);
+}
+
+/* Timeline for Order Status History */
+.op-timeline {
+    list-style: none;
+    padding-left: 1.25rem;
+    border-left: 2px solid #cbd5e1;
+    margin: 0;
+}
+
+.op-timeline-item {
+    position: relative;
+    padding-bottom: 1rem;
+    padding-left: 0.75rem;
+}
+
+.op-timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -1.62rem;
+    top: 0.3rem;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--op-primary);
+    border: 2px solid #fff;
+}
+
+@media (max-width: 991.98px) {
+    .op-shell {
+        flex-direction: column;
+    }
+    .op-sidebar {
+        width: 100%;
+    }
+}

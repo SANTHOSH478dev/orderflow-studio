@@ -1,7 +1,9 @@
 package com.orderpulse.model;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 
 /**
  * Represents a customer demonstration order.
@@ -100,5 +102,15 @@ public class Order {
 
     public void setCreatedByName(String createdByName) {
         this.createdByName = createdByName;
+    }
+
+    @JsonIgnore
+    public String getCreatedAtFormatted() {
+        return createdAt == null ? "-" : createdAt.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm"));
+    }
+
+    @JsonIgnore
+    public String getUpdatedAtFormatted() {
+        return updatedAt == null ? "-" : updatedAt.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm"));
     }
 }

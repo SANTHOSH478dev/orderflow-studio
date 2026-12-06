@@ -1,6 +1,8 @@
 package com.orderpulse.model;
 
+import com.fasterxml.jackson.annotation.JsonIgnore;
 import java.time.LocalDateTime;
+import java.time.format.DateTimeFormatter;
 
 /**
  * Audit entry tracking every status change on an order.
@@ -71,5 +73,10 @@ public class OrderStatusHistory {
 
     public void setChangedAt(LocalDateTime changedAt) {
         this.changedAt = changedAt;
+    }
+
+    @JsonIgnore
+    public String getChangedAtFormatted() {
+        return changedAt == null ? "-" : changedAt.format(DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss"));
     }
 }
