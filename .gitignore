@@ -10,6 +10,9 @@ release.properties
 .env
 .env.local
 *.env
+.env
+.env.*
+!.env.example
 
 # Downloaded agents / binaries
 *.jar

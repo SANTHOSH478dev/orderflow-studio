@@ -102,7 +102,7 @@
         <div class="op-card p-4">
             <h3 class="h6 fw-semibold mb-3">Status Actions</h3>
             <c:choose>
-                <c:when test="${order.status.final}">
+                <c:when test="${order.status['final']}">
                     <p class="small text-muted mb-0">
                         This order is in a final state (<strong><c:out value="${order.status}" /></strong>) and cannot transition further.
                     </p>

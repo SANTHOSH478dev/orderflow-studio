@@ -3,11 +3,7 @@
 -- Demo Order Management System - No real payments or real customer PII
 -- ============================================================================
 
-CREATE DATABASE IF NOT EXISTS orderpulse_db
-    CHARACTER SET utf8mb4
-    COLLATE utf8mb4_unicode_ci;
-
-USE orderpulse_db;
+USE defaultdb;
 
 -- 1. Users table (authentication & role-based access control)
 CREATE TABLE IF NOT EXISTS users (
